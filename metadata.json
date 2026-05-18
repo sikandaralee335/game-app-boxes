@@ -1,0 +1,6 @@
+{
+  "name": "Neon Rift: Cyber Runner",
+  "description": "A fast-paced 3D-perspective endless runner set in a neon-drenched cyberpunk future. Dodge obstacles, collect coins, and survive the high-speed tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
